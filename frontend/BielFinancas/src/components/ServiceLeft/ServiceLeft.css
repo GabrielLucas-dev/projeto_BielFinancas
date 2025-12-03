@@ -1,0 +1,22 @@
+.container-serviceLeft{
+    display: flex;
+    
+    justify-content: center;
+    height: 100%;
+}
+
+.container-serviceLeft div{
+    width: 440px;
+    height: 100%;
+}
+
+.container-serviceLeft div img{
+    width: 100%;
+    height: 100%;
+}
+
+@media(max-width: 968px){
+    .container-serviceLeft div{
+        width: 100%;
+    }
+}

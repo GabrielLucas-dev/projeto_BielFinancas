@@ -1,0 +1,7 @@
+node_modules
+vite.config.js
+README.md
+package.json
+package-lock.json
+eslint.config.js
+vite.config.js

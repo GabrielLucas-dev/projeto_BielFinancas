@@ -1,0 +1,35 @@
+.container-footer{
+    min-height: 10vh;
+    max-height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(to right, rgb(7, 7, 86),rgb(2, 2, 55));
+    color:#fff;
+    padding: 0.5rem 0;
+    align-items: center;
+    border-top: 1px solid #ffffff4b;
+}
+
+.container-footer p{
+    padding-top: 2px;
+}
+
+.container-footer span{
+    text-decoration: underline;
+    color: rgb(220, 220, 220);
+}
+
+.inner-icons{
+    font-size: 1.25rem;
+}
+
+.inner-icons a{
+    color: #fff;
+    margin: 0 2px;
+}
+
+.inner-icons a:hover{
+    color: darksalmon;
+    transition: .2s ease;
+}

@@ -1,0 +1,26 @@
+.container-banner{
+    width: 100%;
+    min-height: 480px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgba(220, 220, 220, 0.907);
+}
+
+.inner-banner{
+    width: 50%;
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 32px;
+}
+
+.inner-banner span{
+    color: rgb(64, 104, 227);
+}
+
+.inner-banner p{
+    padding: 0 30px;
+}
