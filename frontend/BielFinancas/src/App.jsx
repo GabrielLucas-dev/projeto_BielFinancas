@@ -1,40 +1,20 @@
-import Banner from "./components/Banner/Banner"
-import Header from "./components/Header/Header"
-import Container from "./components/Container/Container"
-import Cards from "./components/Cards/Cards"
-import { faBolt, faBomb, faFire } from "@fortawesome/free-solid-svg-icons";
-import ContainerService from "./components/ContainerService/ContainerService";
-import Footer from "./components/Footer/Footer";
+import { BrowserRouter, Route, Routes } from 'react-router'
+import Home from "./pages/home/Home"
+import About from './pages/about/About'
+import Releases from './pages/releases/Releases'
+import Wallet from './pages/wallet/Wallet'
 
 function App() {
 
-  const divCards ={
-    display: "flex",
-    justifyContent: "center",
-    paddingTop: "1.5rem",
-    flexWrap: "wrap",
-  }
-
   return (
-    <>
-    <Header />
-    
-    <Banner image="financas"/>
-    
-    <ContainerService/>   {/* componente com dois outros componentes dentro dele, então não esta renderizando apenas o container mas sim o conteudo por completo */}
-    
-    <Container>
-      <h2>Confira nossos planos!</h2>
-      <div style={divCards}>
-      <Cards icon={faBomb} titulo={"Plano Iniciante"} precoAntigo={"R$59,90"} preco={"R$49,90"} />
-      <Cards icon={faBolt} titulo={"Plano Intermediario"} precoAntigo={"R$65,90"} preco={"R$59,90"}/>
-      <Cards icon={faFire} titulo={"Plano Mestre"} precoAntigo={"R$70,90"} preco={"R$64,90"}/>
-      </div>
-    </Container>
-    
-    <Footer />
-    
-    </> 
+  <BrowserRouter>
+    <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/releases" element={<Releases />} />
+        <Route path="/wallet" element={<Wallet />} />
+    </Routes>
+  </BrowserRouter> 
   )
 }
 

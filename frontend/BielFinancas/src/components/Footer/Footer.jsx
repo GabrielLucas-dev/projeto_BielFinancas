@@ -6,7 +6,7 @@ function Footer() {
     return(
         <section className='container-footer'>
             <div className='footer-text'>
-                <p>Feito por <span>dev.gabriel</span></p>
+                <p>Feito por <a href="https://github.com/GabrielLucas-dev">GabrielLucas-dev</a></p>
             </div>
             <div className='inner-icons'>
                 <a href=""><FontAwesomeIcon icon={faFacebookF} /></a>

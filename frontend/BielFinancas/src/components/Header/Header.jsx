@@ -2,6 +2,7 @@ import './Header.css'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faBars } from "@fortawesome/free-solid-svg-icons"
 import { useState } from 'react'
+import { Link } from 'react-router'
 
 function Header() {
 
@@ -10,7 +11,6 @@ function Header() {
     const toggleMenu = () => {
         //esta setando a função do menu como o contrario do estado atual, ou seja, se esta true vai para false e viceversa
         setShowMenu(!showMenu)
-        console.log(showMenu)
     }
 
     return(
@@ -18,13 +18,13 @@ function Header() {
         <section className='container-header'> 
             <div className='div-width'>
                 <div className='div-logo'>
-                    <h2>Biel<span>Finanças</span></h2>
+                    <Link to="/" className='link-logo'><h2>Biel<span>Finanças</span></h2></Link>
                 </div>
                 <div className='div-links'>
                     <ul>
-                        <li>Sobre</li>
-                        <li>Lançamento</li>
-                        <li>Carteira</li>
+                        <Link to="/about" className='link-header'>Sobre</Link>
+                        <Link to="/releases" className='link-header'>Lançamento</Link>
+                        <Link to="/wallet" className='link-header'>Carteira</Link>
                     </ul>
                 </div>
                     <div className='menu-button'>

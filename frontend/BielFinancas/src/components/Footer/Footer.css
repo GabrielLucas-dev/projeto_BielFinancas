@@ -15,9 +15,14 @@
     padding-top: 2px;
 }
 
-.container-footer span{
+.container-footer a{
     text-decoration: underline;
-    color: rgb(220, 220, 220);
+    color: #fff;
+}
+
+.container-footer a:hover{
+    transition: .2 ease;
+    color: rgb(210, 210, 210);
 }
 
 .inner-icons{

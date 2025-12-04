@@ -17,8 +17,20 @@
     justify-content: space-between;
 }
 
+.div-logo Link{
+    text-decoration: none;
+    color: white;
+}
+
+.div-logo .link-logo{
+    text-decoration: none;
+    color: #fff;
+}
+
 .div-logo span{
     color: rgb(64, 104, 227);
+    text-decoration: none;
+
 }
 
 .div-links ul{
@@ -26,12 +38,13 @@
     gap: 24px;
 }
 
-.div-links ul li{
+.div-links ul .link-header{
     list-style: none;
     color: rgb(64, 104, 227);
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 600;
     cursor: pointer;
+    text-decoration: none;
 }
 
 .div-links ul li:hover{
@@ -80,8 +93,9 @@
 
 .inner-mobileMenu a{
     text-decoration: none;
-    color: #fff;
+    color: rgb(64, 104, 227);
     margin: 6px 0;
+    font-weight: 500;
 }
 
 .inner-mobileMenu a:hover{
